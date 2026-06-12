@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
 import { 
-  Compass, 
   Users, 
   Award, 
   MapPin, 
@@ -12,9 +11,6 @@ import {
   ArrowUpRight,
   Sparkles,
   ExternalLink,
-  Shield,
-  Layers,
-  HelpCircle,
   X
 } from 'lucide-react';
 
